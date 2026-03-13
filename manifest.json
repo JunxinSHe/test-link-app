@@ -2,7 +2,7 @@
   "name": "测试链接应用",
   "short_name": "测试应用",
   "description": "点击图标直接访问测试链接",
-  "start_url": "index.html",
+  "start_url": "https://m.saikelogic.com/pages/assessment/index/?u=be252e11-4651-47a8-b211-2b47d56a1676",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#4a90e2",
@@ -39,7 +39,7 @@
       "name": "直接测试",
       "short_name": "测试",
       "description": "直接进入测试页面",
-      "url": "index.html?action=test",
+      "url": "https://m.saikelogic.com/pages/assessment/index/?u=be252e11-4651-47a8-b211-2b47d56a1676",
       "icons": [{ "src": "icons/icon-192x192.png", "sizes": "192x192" }]
     }
   ]
